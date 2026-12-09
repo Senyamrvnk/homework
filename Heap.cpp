@@ -56,7 +56,7 @@ int Heap::top() {
     if (arr.empty()) {
         throw "Heap is empty";
     }
-    return arr[0].second;
+    return arr[0].first;
 }
 
 void Heap::pop() {
