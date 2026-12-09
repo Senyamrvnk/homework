@@ -1,7 +1,7 @@
 #pragma once
 
 struct Node {
-    double value;
+    int value;
     Node* next;
 };
 
@@ -11,8 +11,8 @@ struct Stack {
 };
 
 bool isEmpty(const Stack* s); // проверка на пустоту
-void push(Stack* s, double value); // добавление
+void push(Stack* s, int value); // добавление
 void pop(Stack* s); // удаление
 int size(const Stack* s); // длина
-double top(const Stack* s); // получение верхнего элемента
+int top(const Stack* s); // получение верхнего элемента
 void clear(Stack* s); // очистка
