@@ -3,16 +3,25 @@
 using namespace std;
 
 bool isEmpty(const Stack* s) {
+    if (s == nullptr) {
+        throw "Stack is null";
+    }
     return s->top == nullptr;
 }
 
 void push(Stack* s, double value) {
+    if (s == nullptr) {
+        throw "Stack is null";
+    }
     Node* newNode = new Node{value, s->top};
     s->top = newNode;
     s->size++;
 }
 
 void pop(Stack* s) {
+    if (s == nullptr) {
+        throw "Stack is null";
+    }
     if (isEmpty(s)) {
         throw "Stack is empty";
     }
@@ -24,10 +33,16 @@ void pop(Stack* s) {
 }
 
 int size(const Stack* s) {
+    if (s == nullptr) {
+        throw "Stack is null";
+    }
     return s->size;
 }
 
 double top(const Stack* s) {
+    if (s == nullptr) {
+        throw "Stack is null";
+    }
     if (isEmpty(s)) {
         throw "Stack is empty";
     }
@@ -35,6 +50,9 @@ double top(const Stack* s) {
 }
 
 void clear(Stack* s) {
+    if (s == nullptr) {
+        throw "Stack is null";
+    }
     while (!isEmpty(s)) {
         pop(s);
     }
